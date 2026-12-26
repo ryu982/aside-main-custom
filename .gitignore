@@ -1,0 +1,33 @@
+# 내 바로가기 목록과 아이콘
+local.js
+icons/local/
+
+# 비밀키, 토큰, 인증 정보
+*.pem
+*.key
+*.p12
+*.pfx
+*.crx
+.env
+.env.*
+auth.json
+*credential*
+*secret*
+*token*
+
+# 백업, 로그, 브라우저에서 내보낸 데이터
+*backup*
+*.bak
+*.log
+*.db
+*.sqlite*
+*.csv
+*.har
+*.zip
+
+# 운영체제, 편집기
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
